@@ -25,25 +25,15 @@ public class App {
 
         venda.setNumeroVenda(1);
         venda.setProduto(produto1);  
-        venda.setData(java.sql.Date.valueOf(LocalDate.now()));   
-        
-        
-    
-        
-        
-       System.out.println("dAdos da venda");
-         System.out.println("Numero da venda: " + venda.getNumeroVenda());  
+        venda.setData(java.sql.Date.valueOf(LocalDate.now()));      
+        venda.imprimirvenda(); 
 
-         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy");
-         String dataFormatada = ((java.sql.Date) venda.getData()).toLocalDate().format(formatter);
-         System.out.println("Data da venda: " + dataFormatada);
-
-         System.out.println("Dados do Produto vendido:");
-            System.out.println("Nome do produto: " + venda.getProduto().getNome());
-            System.out.println("Marca do produto: " + venda.getProduto().getMarca());
-            System.out.println("Preco do produto: " + venda.getProduto().getPreco());
-            System.out.println("Quantidade do produto: " + venda.getProduto().getQtde());
-            System.out.println("------------------------------");
+        
+        
+        
+        
+        
+       
        
 
 
