@@ -1,7 +1,7 @@
 public class Produto {
 
     private String nome;
-    private float preco;
+    private Double preco;
     private int qtde;
     private String marca;
     public String getNome() {
@@ -10,10 +10,10 @@ public class Produto {
     public void setNome(String nome) {
         this.nome = nome;
     }
-    public float getPreco() {
+    public Double getPreco() {
         return preco;
     }
-    public void setPreco(float preco) {
+    public void setPreco(Double preco) {
         this.preco = preco;
     }
     public int getQtde() {
