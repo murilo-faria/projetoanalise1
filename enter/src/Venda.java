@@ -28,17 +28,17 @@ public class Venda {
 
     public void imprimirvenda() {
         System.out.println("Dados da venda");
-         System.out.println("Numero da venda: " .getNumeroVenda());  
+         System.out.println("Numero da venda: " + getNumeroVenda());  
 
          DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy");
-         String dataFormatada = ((java.sql.Date) .getData()).toLocalDate().format(formatter);
+         String dataFormatada = ((java.sql.Date) getData()).toLocalDate().format(formatter);
          System.out.println("Data da venda: " + dataFormatada);
 
          System.out.println("Dados do Produto vendido:");
-            System.out.println("Nome do produto: " .getProduto().getNome());
-            System.out.println("Marca do produto: " .getProduto().getMarca());
-            System.out.println("Preco do produto: " .getProduto().getPreco());
-            System.out.println("Quantidade do produto: " .getProduto().getQtde());
+            System.out.println("Nome do produto: " + getProduto().getNome());
+            System.out.println("Marca do produto: " + getProduto().getMarca());
+            System.out.println("Preco do produto: " + getProduto().getPreco());
+            System.out.println("Quantidade do produto: " + getProduto().getQtde());
             System.out.println("------------------------------");
     }
     
